@@ -1,0 +1,17 @@
+[
+    {
+        "directory": "C:\\jubjang\\Dev\\traeopengl",
+        "command": "dmc -c -IC:\\tools\\dm\\stlport\\stlport -IC:\\tools\\dm\\include -I.\\include -I.\\include\\glm glad.c",
+        "file": "glad.c"
+    },
+    {
+        "directory": "C:\\jubjang\\Dev\\traeopengl",
+        "command": "copy .\\lib\\glfw3.dll .\\glfw3.dll",
+        "file": "glfw3.dll"
+    },
+    {
+        "directory": "C:\\jubjang\\Dev\\traeopengl",
+        "command": "dmc -IC:\\tools\\dm\\stlport\\stlport -IC:\\tools\\dm\\include -I.\\include -I.\\include\\glm main.cpp  glad.obj .\\lib\\glfw3.lib winmm.lib wsock32.lib ws2_32.lib",
+        "file": "main.cpp"
+    }
+]
